@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sales Dashboard</title>
+  <meta name="description" content="Sales dashboard with KPIs, charts, and recent orders." />
+  <meta name="theme-color" content="#0b0b10" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar" data-header>
+    <div class="container topbar-row">
+      <a class="brand" href="index.html" aria-label="Back to website">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">Sales</span>
+          <span class="brand-sub">Dashboard</span>
+        </span>
+      </a>
+
+      <nav class="topnav" aria-label="Dashboard">
+        <a class="active" href="dashboard.html">Overview</a>
+        <a href="#orders">Orders</a>
+        <a href="#products">Products</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <div class="range" role="group" aria-label="Date range">
+          <button class="chip" type="button" data-range="7d">7D</button>
+          <button class="chip" type="button" data-range="30d">30D</button>
+          <button class="chip" type="button" data-range="90d">90D</button>
+          <button class="chip" type="button" data-range="ytd">YTD</button>
+        </div>
+
+        <label class="select">
+          <span class="sr-only">Channel</span>
+          <select id="channelSelect" aria-label="Channel filter">
+            <option value="all" selected>All channels</option>
+            <option value="walk-in">Walk-in</option>
+            <option value="delivery">Delivery</option>
+            <option value="catering">Catering</option>
+            <option value="online">Online</option>
+          </select>
+        </label>
+
+        <button class="btn" type="button" id="exportBtn">Export</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container hero">
+      <div class="hero-left">
+        <h1>Good morning.</h1>
+        <p class="muted">Here’s a clean snapshot of performance and what’s driving your sales.</p>
+      </div>
+      <div class="hero-right">
+        <div class="mini">
+          <div class="mini-title">Live status</div>
+          <div class="mini-row">
+            <span class="dot" aria-hidden="true"></span>
+            <span class="mini-text">Tracking updates</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container kpis" aria-label="Key performance indicators">
+      <article class="card kpi">
+        <div class="kpi-top">
+          <div class="kpi-label">Revenue</div>
+          <div class="kpi-delta up" id="revDelta">+0%</div>
+        </div>
+        <div class="kpi-value" id="revValue">₵0</div>
+        <div class="kpi-sub muted">vs previous period</div>
+        <svg class="spark" viewBox="0 0 120 36" aria-hidden="true" id="revSpark"></svg>
+      </article>
+
+      <article class="card kpi">
+        <div class="kpi-top">
+          <div class="kpi-label">Orders</div>
+          <div class="kpi-delta up" id="ordDelta">+0%</div>
+        </div>
+        <div class="kpi-value" id="ordValue">0</div>
+        <div class="kpi-sub muted">vs previous period</div>
+        <svg class="spark" viewBox="0 0 120 36" aria-hidden="true" id="ordSpark"></svg>
+      </article>
+
+      <article class="card kpi">
+        <div class="kpi-top">
+          <div class="kpi-label">Avg. order value</div>
+          <div class="kpi-delta down" id="aovDelta">0%</div>
+        </div>
+        <div class="kpi-value" id="aovValue">₵0</div>
+        <div class="kpi-sub muted">vs previous period</div>
+        <svg class="spark" viewBox="0 0 120 36" aria-hidden="true" id="aovSpark"></svg>
+      </article>
+
+      <article class="card kpi">
+        <div class="kpi-top">
+          <div class="kpi-label">Conversion</div>
+          <div class="kpi-delta up" id="convDelta">+0%</div>
+        </div>
+        <div class="kpi-value" id="convValue">0.0%</div>
+        <div class="kpi-sub muted">site orders / visits</div>
+        <svg class="spark" viewBox="0 0 120 36" aria-hidden="true" id="convSpark"></svg>
+      </article>
+    </section>
+
+    <section class="container grid2">
+      <article class="card panel">
+        <div class="panel-head">
+          <div>
+            <h2>Revenue trend</h2>
+            <p class="muted">Daily revenue for the selected range.</p>
+          </div>
+          <div class="panel-actions">
+            <button class="chip" type="button" data-metric="revenue">Revenue</button>
+            <button class="chip" type="button" data-metric="orders">Orders</button>
+          </div>
+        </div>
+        <div class="chart" aria-label="Revenue trend chart">
+          <svg id="trendChart" viewBox="0 0 560 220" role="img" aria-label="Line chart"></svg>
+        </div>
+      </article>
+
+      <article class="card panel">
+        <div class="panel-head">
+          <div>
+            <h2>Channel mix</h2>
+            <p class="muted">Where orders are coming from.</p>
+          </div>
+          <div class="legend" aria-label="Channel legend">
+            <span><i class="swatch s1" aria-hidden="true"></i>Walk-in</span>
+            <span><i class="swatch s2" aria-hidden="true"></i>Delivery</span>
+            <span><i class="swatch s3" aria-hidden="true"></i>Catering</span>
+            <span><i class="swatch s4" aria-hidden="true"></i>Online</span>
+          </div>
+        </div>
+        <div class="chart">
+          <svg id="mixChart" viewBox="0 0 560 220" role="img" aria-label="Bar chart"></svg>
+        </div>
+      </article>
+    </section>
+
+    <section class="container grid2">
+      <article class="card panel" id="orders">
+        <div class="panel-head">
+          <div>
+            <h2>Recent orders</h2>
+            <p class="muted">Last 10 orders (sample data).</p>
+          </div>
+          <div class="search">
+            <label class="sr-only" for="orderSearch">Search orders</label>
+            <input id="orderSearch" placeholder="Search customer, id, status…" />
+          </div>
+        </div>
+
+        <div class="table-wrap" role="region" aria-label="Recent orders table" tabindex="0">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Order</th>
+                <th>Customer</th>
+                <th>Channel</th>
+                <th>Status</th>
+                <th class="right">Total</th>
+              </tr>
+            </thead>
+            <tbody id="ordersBody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card panel" id="products">
+        <div class="panel-head">
+          <div>
+            <h2>Top products</h2>
+            <p class="muted">Revenue contribution by item.</p>
+          </div>
+        </div>
+
+        <div class="list" id="productsList" aria-label="Top products list"></div>
+      </article>
+    </section>
+
+    <footer class="container footer">
+      <div class="muted">© <span id="year"></span> Sales Dashboard</div>
+      <div class="muted">Built as a static demo (HTML/CSS/JS)</div>
+    </footer>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

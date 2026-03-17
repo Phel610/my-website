@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verdant — Carbon Management Platform</title>
+  <meta name="description" content="Verdant helps sustainability teams track, trade, and offset carbon credits with AI-powered insights. Trusted by 1,200+ companies worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Announce Bar -->
+  <div id="announceBar" class="announce-bar">
+    <span class="announce-text">
+      🌱 Verdant raises $24M Series A to accelerate global carbon markets &nbsp;·&nbsp;
+      <a href="#" class="announce-link">Read more →</a>
+    </span>
+    <button id="announceClose" class="announce-close" aria-label="Dismiss announcement">✕</button>
+  </div>
+
+  <!-- Header -->
+  <header class="header" data-header data-scrolled="false">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Verdant home">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 3C8.477 3 4 7.477 4 13c0 3.5 1.75 6.59 4.41 8.5C9.5 22.3 11 24.5 11 26h6c0-1.5 1.5-3.7 2.59-4.5C22.25 19.59 24 16.5 24 13c0-5.523-4.477-10-10-10z" stroke="#00cc6a" stroke-width="1.8" fill="none"/>
+          <path d="M14 8v10M10 12l4-4 4 4" stroke="#00cc6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Verdant</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how" class="nav-link">How it works</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#" class="nav-link">Docs</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Switch to light mode">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="3" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8.5 1v1.5M8.5 14.5V16M1 8.5h1.5M14.5 8.5H16M3.05 3.05l1.06 1.06M12.89 12.89l1.06 1.06M3.05 13.95l1.06-1.06M12.89 4.11l1.06-1.06" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true">
+            <path d="M14.5 10a6.5 6.5 0 01-8-8 6.502 6.502 0 000 13 6.5 6.5 0 008-5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <a href="#" class="btn btn-ghost">Sign in</a>
+        <a href="#" class="btn btn-green">Get started free</a>
+        <button class="hamburger" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" data-mobile-nav data-open="false">
+      <a href="#features" class="mobile-nav-link">Features</a>
+      <a href="#how" class="mobile-nav-link">How it works</a>
+      <a href="#pricing" class="mobile-nav-link">Pricing</a>
+      <a href="#" class="mobile-nav-link">Docs</a>
+      <div class="mobile-nav-actions">
+        <a href="#" class="btn btn-ghost">Sign in</a>
+        <a href="#" class="btn btn-green">Get started free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <!-- Left Column -->
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span class="live-dot"></span>
+            Trusted by 1,200+ sustainability teams
+          </div>
+
+          <h1 class="hero-h1">
+            Carbon management,<br />
+            <em>finally done right.</em>
+          </h1>
+
+          <p class="hero-sub">
+            Verdant gives your sustainability team a single platform to measure, report, trade, and offset carbon — with real-time data and AI-powered guidance built in.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#" class="btn btn-green btn-lg">Start for free</a>
+            <a href="#" class="btn btn-outline btn-lg">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M7.5 6.5l5 2.5-5 2.5V6.5z" fill="currentColor"/>
+              </svg>
+              Watch demo
+            </a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="proof-stat">
+              <span class="proof-val">2.4M</span>
+              <span class="proof-label">tCO₂e offset</span>
+            </div>
+            <div class="proof-sep"></div>
+            <div class="proof-stat">
+              <span class="proof-val">$340M</span>
+              <span class="proof-label">credits traded</span>
+            </div>
+            <div class="proof-sep"></div>
+            <div class="proof-stat">
+              <span class="proof-val">47</span>
+              <span class="proof-label">countries</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Dashboard Mockup -->
+        <div class="hero-right">
+          <div class="mock-dashboard">
+
+            <!-- Browser chrome -->
+            <div class="mock-chrome">
+              <div class="chrome-dots">
+                <span class="cdot cdot-red"></span>
+                <span class="cdot cdot-yellow"></span>
+                <span class="cdot cdot-green"></span>
+              </div>
+              <div class="chrome-title">Carbon Overview</div>
+              <div class="chrome-live">
+                <span class="live-dot live-dot-sm"></span>
+                Live
+              </div>
+            </div>
+
+            <!-- Metric -->
+            <div class="mock-metric">
+              <div class="mock-metric-label">Net Carbon Balance</div>
+              <div class="mock-metric-value">−12,847 <span class="mock-unit">tCO₂e</span></div>
+              <div class="mock-metric-delta">↓ 23% vs last year</div>
+              <div class="mock-tags">
+                <span class="mock-tag mock-tag-green">Net-zero path ✓</span>
+                <span class="mock-tag mock-tag-blue">SBTi aligned</span>
+              </div>
+            </div>
+
+            <!-- Bar chart -->
+            <div class="mock-chart">
+              <div class="chart-col"><div class="chart-bar" style="--h:38%"></div><span>Jan</span></div>
+              <div class="chart-col"><div class="chart-bar" style="--h:52%"></div><span>Feb</span></div>
+              <div class="chart-col"><div class="chart-bar" style="--h:61%"></div><span>Mar</span></div>
+              <div class="chart-col"><div class="chart-bar" style="--h:44%"></div><span>Apr</span></div>
+              <div class="chart-col"><div class="chart-bar" style="--h:73%"></div><span>May</span></div>
+              <div class="chart-col"><div class="chart-bar" style="--h:88%"></div><span>Jun</span></div>
+              <div class="chart-col"><div class="chart-bar active" style="--h:95%"></div><span>Jul</span></div>
+              <div class="chart-col"><div class="chart-bar dim" style="--h:65%"></div><span>Aug</span></div>
+              <div class="chart-col"><div class="chart-bar dim" style="--h:48%"></div><span>Sep</span></div>
+            </div>
+
+            <!-- Footer stats -->
+            <div class="mock-footer">
+              <span class="mock-foot-stat">284 Active Credits</span>
+              <span class="mock-foot-stat mock-foot-amber">12 Pending</span>
+              <span class="mock-foot-stat mock-foot-green">VERRA Certified</span>
+            </div>
+
+          </div>
+
+          <!-- Float card A -->
+          <div class="mock-float float-a">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="10" cy="10" r="9" stroke="#00cc6a" stroke-width="1.5"/>
+              <path d="M6 10l3 3 5-5" stroke="#00cc6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="float-text">
+              <div class="float-title">Credit Verified</div>
+              <div class="float-sub">2,500 tCO₂e · VERRA VCS</div>
+            </div>
+          </div>
+
+          <!-- Float card B -->
+          <div class="mock-float float-b">
+            <div class="float-title">Net-zero target 2030</div>
+            <div class="float-prog-wrap">
+              <div class="float-prog-bar">
+                <div class="float-prog-fill"></div>
+              </div>
+              <span class="float-prog-pct">73%</span>
+            </div>
+            <div class="float-sub">On track · 27% remaining</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Logos -->
+    <div class="logos-section">
+      <div class="container">
+        <div class="logos-label">Trusted by sustainability teams at</div>
+        <div class="logos-marquee-wrap">
+          <div class="logos-track">
+            <span>Nexfield Energy</span>
+            <span>Axiom Corp</span>
+            <span>Strata Finance</span>
+            <span>Velora Technologies</span>
+            <span>Castlebrook Industries</span>
+            <span>Meridian Agriculture</span>
+            <span>Orbis Capital</span>
+            <span>Solaris Group</span>
+            <span>Terranova Shipping</span>
+            <span>Altis Pharma</span>
+            <span>Nexfield Energy</span>
+            <span>Axiom Corp</span>
+            <span>Strata Finance</span>
+            <span>Velora Technologies</span>
+            <span>Castlebrook Industries</span>
+            <span>Meridian Agriculture</span>
+            <span>Orbis Capital</span>
+            <span>Solaris Group</span>
+            <span>Terranova Shipping</span>
+            <span>Altis Pharma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Platform</div>
+          <h2 class="section-h2">Everything your team needs<br />to reach net zero</h2>
+          <p class="section-sub">One platform for emissions tracking, credit trading, compliance reporting, and team collaboration — no spreadsheets required.</p>
+        </div>
+
+        <div class="features-bento">
+
+          <!-- Card 1: Wide -->
+          <div class="feature-card wide">
+            <div class="feature-card-main">
+              <div class="feature-icon green">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <h3 class="feature-h3">Emissions Tracking</h3>
+              <p class="feature-desc">Automatically capture Scope 1, 2, and 3 emissions across your entire value chain. Real-time dashboards keep every stakeholder aligned.</p>
+              <ul class="feature-list">
+                <li>Automated data ingestion from 200+ integrations</li>
+                <li>GHG Protocol and ISO 14064 compliant methodology</li>
+                <li>Scope 3 supply chain visibility with supplier portals</li>
+              </ul>
+            </div>
+            <div class="feature-card-side">
+              <div class="inline-chart">
+                <div class="ic-bar" style="--ih:40%"></div>
+                <div class="ic-bar" style="--ih:60%"></div>
+                <div class="ic-bar" style="--ih:50%"></div>
+                <div class="ic-bar" style="--ih:75%"></div>
+                <div class="ic-bar active" style="--ih:90%"></div>
+                <div class="ic-bar" style="--ih:65%"></div>
+              </div>
+              <p class="feature-chart-label">Emissions trend · Past 6 quarters</p>
+            </div>
+          </div>
+
+          <!-- Card 2: Marketplace -->
+          <div class="feature-card">
+            <div class="feature-icon teal">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                <line x1="3" y1="6" x2="21" y2="6"/>
+                <path d="M16 10a4 4 0 01-8 0"/>
+              </svg>
+            </div>
+            <h3 class="feature-h3">Carbon Marketplace</h3>
+            <p class="feature-desc">Buy and retire verified carbon credits from curated project portfolios. Direct access to VERRA, Gold Standard, and CAR registries.</p>
+          </div>
+
+          <!-- Card 3: Compliance -->
+          <div class="feature-card">
+            <div class="feature-icon blue">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="14" height="18" rx="2"/>
+                <path d="M8 7h6M8 11h6M8 15h4"/>
+              </svg>
+            </div>
+            <h3 class="feature-h3">Compliance Reports</h3>
+            <p class="feature-desc">Generate audit-ready reports for CDP, GRI, TCFD, and SFDR with one click. Stay ahead of evolving regulatory requirements globally.</p>
+          </div>
+
+          <!-- Card 4: API -->
+          <div class="feature-card">
+            <div class="feature-icon amber">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="6 6 0 12 6 18"/>
+                <line x1="14" y1="4" x2="8" y2="20"/>
+              </svg>
+            </div>
+            <h3 class="feature-h3">API &amp; Integrations</h3>
+            <p class="feature-desc">Connect Verdant to your existing ERP, HR, and IoT stack. REST and GraphQL APIs with SDKs for every major language.</p>
+            <div class="feature-code-block">
+              <pre><code><span class="c-green">GET</span> <span class="c-blue">/v1/emissions/scope</span><span class="c-faint">?entity=all&amp;period=2026-Q3</span>
+<span class="c-green">→ 200 OK</span> <span class="c-faint">· 12ms</span>
+<span class="c-amber">{ balance: <span class="c-blue">-12847</span>, unit: <span class="c-green">"tCO2e"</span> }</span></code></pre>
+            </div>
+          </div>
+
+          <!-- Card 5: Access Controls -->
+          <div class="feature-card">
+            <div class="feature-icon purple">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-h3">Team &amp; Access Controls</h3>
+            <p class="feature-desc">Role-based permissions, SSO, and audit logs built in. Manage subsidiary entities and external auditors with fine-grained access policies.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <div class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <div class="stat-value" data-count="2.4" data-suffix="M">2.4M</div>
+          <div class="stat-label">tCO₂e offset to date</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-value" data-prefix="$" data-count="340" data-suffix="M">$340M</div>
+          <div class="stat-label">in verified credits traded</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-value" data-count="1200" data-suffix="+">1,200+</div>
+          <div class="stat-label">companies on platform</div>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <div class="stat-value" data-count="47">47</div>
+          <div class="stat-label">countries represented</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How It Works -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">How it works</div>
+          <h2 class="section-h2">From data to net zero<br />in three steps</h2>
+        </div>
+
+        <div class="how-grid">
+
+          <div class="how-step">
+            <div class="how-num">01</div>
+            <div class="how-connector"></div>
+            <h3 class="how-h3">Connect your data</h3>
+            <p class="how-p">Sync emissions data from your utility bills, fleet management, supply chain systems, and financial records via our 200+ pre-built connectors or API.</p>
+          </div>
+
+          <div class="how-step">
+            <div class="how-num">02</div>
+            <div class="how-connector"></div>
+            <h3 class="how-h3">Get AI-powered insights</h3>
+            <p class="how-p">Our AI engine benchmarks your footprint against industry peers, identifies reduction opportunities, and models different decarbonization pathways automatically.</p>
+          </div>
+
+          <div class="how-step">
+            <div class="how-num">03</div>
+            <h3 class="how-h3">Take action and offset</h3>
+            <p class="how-p">Execute reduction plans, purchase high-quality verified credits from our marketplace, and retire them against your net-zero targets — all in one workflow.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Pricing</div>
+          <h2 class="section-h2">Simple, transparent pricing</h2>
+          <p class="section-sub">Start free, scale as you grow. No hidden fees, no lock-in contracts.</p>
+        </div>
+
+        <div class="pricing-toggle-wrap">
+          <button class="toggle-btn active" data-period="monthly" aria-pressed="true">Monthly</button>
+          <button class="toggle-btn" data-period="annual" aria-pressed="false">
+            Annual <span class="save-badge">Save 20%</span>
+          </button>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- Starter -->
+          <article class="price-card">
+            <div class="price-plan">Starter</div>
+            <div class="price-row">
+              <span class="price-amount">Free</span>
+            </div>
+            <p class="price-desc">Perfect for small teams getting started with carbon accounting.</p>
+            <a href="#" class="btn btn-outline price-btn">Get started free</a>
+            <ul class="price-features">
+              <li>Up to 3 team members</li>
+              <li>Basic Scope 1 &amp; 2 tracking</li>
+              <li>5 integrations</li>
+              <li>Monthly summary reports</li>
+              <li class="disabled">Carbon marketplace access</li>
+              <li class="disabled">AI-powered insights</li>
+              <li class="disabled">Priority support</li>
+            </ul>
+          </article>
+
+          <!-- Scale -->
+          <article class="price-card featured">
+            <div class="price-popular">Most popular</div>
+            <div class="price-plan">Scale</div>
+            <div class="price-row">
+              <span class="price-curr">$</span>
+              <span class="price-amount price-val" data-monthly="149" data-annual="119">149</span>
+              <span class="price-per">/mo</span>
+            </div>
+            <p class="price-desc">For growing sustainability teams needing the full platform.</p>
+            <a href="#" class="btn btn-green price-btn">Start free trial</a>
+            <ul class="price-features">
+              <li>Up to 25 team members</li>
+              <li>Full Scope 1, 2 &amp; 3 tracking</li>
+              <li>Unlimited integrations</li>
+              <li>Compliance reports (CDP, GRI, TCFD)</li>
+              <li>Carbon marketplace access</li>
+              <li>AI-powered insights</li>
+              <li class="disabled">Custom SLAs &amp; dedicated support</li>
+            </ul>
+          </article>
+
+          <!-- Enterprise -->
+          <article class="price-card">
+            <div class="price-plan">Enterprise</div>
+            <div class="price-row">
+              <span class="price-amount">Custom</span>
+            </div>
+            <p class="price-desc">For large organizations with complex reporting and governance needs.</p>
+            <a href="#" class="btn btn-outline price-btn">Talk to sales</a>
+            <ul class="price-features">
+              <li>Unlimited team members</li>
+              <li>Full Scope 1, 2 &amp; 3 tracking</li>
+              <li>Unlimited integrations</li>
+              <li>All compliance frameworks</li>
+              <li>Carbon marketplace access</li>
+              <li>AI-powered insights</li>
+              <li>Custom SLAs &amp; dedicated support</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Customer stories</div>
+          <h2 class="section-h2">Trusted by teams that<br />take sustainability seriously</h2>
+        </div>
+
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <blockquote class="testimonial-text">
+              Verdant cut our emissions reporting time from six weeks to two days. What used to require three consultants now happens automatically every quarter.
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="--c:#00cc6a">SC</div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Sarah Chen</div>
+                <div class="testimonial-role">VP Sustainability, Nexfield Energy</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card featured">
+            <div class="testimonial-quote">"</div>
+            <blockquote class="testimonial-text">
+              The marketplace alone saved us 18% on credit procurement costs in our first year. The quality filters and VERRA verification give our board real confidence in our offsets.
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="--c:#60a5fa">MW</div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Marcus Webb</div>
+                <div class="testimonial-role">CFO, Axiom Capital</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-quote">"</div>
+            <blockquote class="testimonial-text">
+              Our CDP submission used to be a nightmare. With Verdant, we hit our A- rating for the first time and the entire process took less than a week with our lean team of two.
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="--c:#2dd4bf">PN</div>
+              <div class="testimonial-meta">
+                <div class="testimonial-name">Priya Nair</div>
+                <div class="testimonial-role">Head of ESG, Strata Finance</div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-glow"></div>
+      <div class="container cta-inner">
+        <div class="eyebrow">Get started</div>
+        <h2 class="cta-h2">Start reducing your carbon<br />footprint today.</h2>
+        <p class="cta-sub">Join 1,200+ sustainability teams using Verdant to hit their net-zero targets faster, with less effort and greater confidence.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn-green btn-lg">Create free account</a>
+          <a href="#" class="btn btn-ghost btn-lg">Book a demo</a>
+        </div>
+        <p class="cta-fine">No credit card required. Set up in under 10 minutes.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo" aria-label="Verdant home">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M14 3C8.477 3 4 7.477 4 13c0 3.5 1.75 6.59 4.41 8.5C9.5 22.3 11 24.5 11 26h6c0-1.5 1.5-3.7 2.59-4.5C22.25 19.59 24 16.5 24 13c0-5.523-4.477-10-10-10z" stroke="#00cc6a" stroke-width="1.8" fill="none"/>
+            <path d="M14 8v10M10 12l4-4 4 4" stroke="#00cc6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">Verdant</span>
+        </a>
+        <p class="footer-desc">Carbon management for the companies building a sustainable future.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="X (Twitter)">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4l16 16M20 4L4 20"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="4"/>
+              <path d="M7 10v7M7 7v.01M12 17v-4c0-1.1.9-2 2-2s2 .9 2 2v4M12 10v7"/>
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Product</div>
+        <a href="#features" class="footer-link">Features</a>
+        <a href="#pricing" class="footer-link">Pricing</a>
+        <a href="#" class="footer-link">Changelog</a>
+        <a href="#" class="footer-link">Roadmap</a>
+        <a href="#" class="footer-link">Status</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Company</div>
+        <a href="#" class="footer-link">About</a>
+        <a href="#" class="footer-link">Blog</a>
+        <a href="#" class="footer-link">Careers</a>
+        <a href="#" class="footer-link">Press</a>
+        <a href="#" class="footer-link">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Resources</div>
+        <a href="#" class="footer-link">Documentation</a>
+        <a href="#" class="footer-link">API Reference</a>
+        <a href="#" class="footer-link">Integrations</a>
+        <a href="#" class="footer-link">Carbon 101</a>
+        <a href="#" class="footer-link">Case Studies</a>
+      </div>
+
+      <div class="footer-col">
+        <div class="footer-col-title">Legal</div>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Service</a>
+        <a href="#" class="footer-link">Cookie Policy</a>
+        <a href="#" class="footer-link">GDPR</a>
+        <a href="#" class="footer-link">SOC 2</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copy">© <span id="year"></span> Verdant Technologies, Inc. All rights reserved.</span>
+        <div class="footer-badges">
+          <span class="footer-badge">SOC 2 Type II</span>
+          <span class="footer-badge">ISO 27001</span>
+          <span class="footer-badge">GDPR</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
